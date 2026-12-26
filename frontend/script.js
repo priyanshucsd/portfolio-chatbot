@@ -1,4 +1,4 @@
-const API_BASE = "http://127.0.0.1:8000";
+const API_BASE = "https://onrender.com";
 
 const chatScroll = document.getElementById("chat-scroll");
 const welcomeScreen = document.getElementById("welcome-screen");
