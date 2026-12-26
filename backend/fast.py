@@ -111,7 +111,7 @@ def ask_llm(res, question, chat_messages):
     return answer
 
 # --- Parse Resume Once at Server Startup ---
-RESUME_PATH = 'day11/resume/abhay resume new - Abhay Singh.pdf'
+RESUME_PATH = "abhay_resume.pdf"
 parsed_resume = resume_parser(resume_extracter(RESUME_PATH))
 chat_messages = []
 
