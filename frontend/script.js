@@ -1,4 +1,4 @@
-const API_BASE = "https://portfolio-chatbot-api-j1gs.onrender.com";
+const API_BASE = 'https://portfolio-chatbot-api-j1gs.onrender.com';
 
 const chatScroll = document.getElementById("chat-scroll");
 const welcomeScreen = document.getElementById("welcome-screen");
